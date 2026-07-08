@@ -1,7 +1,7 @@
-# Hi 👋 I'm Boss
+#นายหฤษฎ์ เทพอักษร
 
 ## About Me
-- 🎓 Computer Science Student
+- 🎓 Business Computer
 - 💻 Interested in Web Development & DevOps
 - 🌱 Currently learning Cloud Computing
 - 📍 Thailand
