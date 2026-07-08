@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋 I'm Boss
 
-<!--
-**boss17704/boss17704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 Computer Science Student
+- 💻 Interested in Web Development & DevOps
+- 🌱 Currently learning Cloud Computing
+- 📍 Thailand
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Python
+- Java
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Student Management System
+- HTML, CSS, PHP, MySQL
+
+### Library Management System
+- Java + MySQL
+
+## Contact
+
+- Email: harit25447@gmail.com
+- LinkedIn: https://linkedin.com/in/yourname
